@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Romantic Web App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Splash / cover screen -->
+  <div id="splash">
+    <!-- Floating hearts are injected by JS -->
+    <div class="splash-content">
+      <div class="big-heart">💗</div>
+      <h2 class="splash-title">Wanna see my world?</h2>
+      <p class="splash-sub">i made something special for you 🌍</p>
+      <p class="splash-hint">tap anywhere to find out ✨</p>
+    </div>
+  </div>
+
+  <!-- Heart rain canvas — lives behind everything, appears at 1080p -->
+  <div id="hearts-canvas"></div>
+
+  <div class="container" id="main-app" style="display:none;">
+    <h1 id="main-title">Select Quality ✨</h1>
+    <select id="quality-selector">
+      <option value="144">144p</option>
+      <option value="240">240p</option>
+      <option value="360">360p</option>
+      <option value="480">480p</option>
+      <option value="720">720p</option>
+      <option value="1080">1080p</option>
+    </select>
+    <div class="image-container">
+      <img id="earth-image" src="earth.webp" alt="Earth">
+      <img id="final-image" src="her.jpg" alt="Her">
+    </div>
+    <p id="feedback">hmm… something’s there 👀</p>    <!-- Sweet message revealed at 1080p -->
+    <p id="love-note"></p>  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
