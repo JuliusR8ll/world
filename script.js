@@ -60,7 +60,7 @@ const finalImage = document.getElementById('final-image');
 const feedback = document.getElementById('feedback');
 
 const audioEarth = new Audio('earth.mp3');
-const audioLove = new Audio('love.mp3');
+const audioLove = new Audio('lovee.mp3');
 audioEarth.loop = true;
 audioLove.loop = true;
 
